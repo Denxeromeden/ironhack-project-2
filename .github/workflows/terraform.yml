@@ -201,7 +201,7 @@ jobs:
             terraform-providers-${{ runner.os }}-
 
       - name: Configure AWS credentials with read-only plan role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_TF_PLAN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -258,7 +258,7 @@ jobs:
             terraform-providers-${{ runner.os }}-
 
       - name: Configure AWS credentials with read-only plan role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_TF_PLAN }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -323,7 +323,7 @@ jobs:
             terraform-providers-${{ runner.os }}-
 
       - name: Configure AWS credentials for approved apply
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_TF_APPLY }}
           aws-region: ${{ vars.AWS_REGION }}
@@ -381,7 +381,7 @@ jobs:
             terraform-providers-${{ runner.os }}-
 
       - name: Configure AWS credentials with read-only plan role
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_TF_PLAN }}
           aws-region: ${{ vars.AWS_REGION }}
